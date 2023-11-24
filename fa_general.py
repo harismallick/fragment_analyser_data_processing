@@ -84,7 +84,7 @@ def zip_data(uuid) -> None:
 def main():
     run_id = uuid.uuid4()
     create_output_directory(run_id)
-    path = "./2023 11 14 16H 50M Peak Table.csv"
+    path = "./example_fa_data.csv"
     raw_data = open_file(path)
     well_array = create_96_well()
     sliced_df = slice_fa_dataframe(raw_data)
